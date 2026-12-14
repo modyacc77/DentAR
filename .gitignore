@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Databases & Logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Unity (inside unity-ar/)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+
+# ESP32 / PlatformIO / Arduino
+.pio/
+.vscode/ipch/
+
+# Node / Web Dashboard
+node_modules/
+dist/
+build/
+.next/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+*.swp
+
+# Private university forms (never commit student PII)
+*Selection*Form*
+*Particular*Report*
